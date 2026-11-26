@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Controle Touch</string>
+    <string name="accessibility_description">Recebe comandos de botões de controles físicos e executa toques configurados na tela.</string>
+</resources>
